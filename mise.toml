@@ -10,7 +10,7 @@
 # Keep in sync with the `go` directive in go.mod. scripts/check-toolchain-drift.sh
 # fails CI when the two disagree. The Makefile reads GOLANGCI_LINT_VERSION
 # from the golangci-lint line.
-go = "1.27.4"
+go = "1.27.5"
 golangci-lint = "2.15.0"
 
 # Docs site (docs/) and the npm backends below.
